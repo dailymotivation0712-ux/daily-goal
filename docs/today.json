@@ -1,32 +1,6 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "picks": {
-    "badminton": {
-      "id": "e3gUSt3_ZsM",
-      "title": "HSBC Play of the Day | All-out attack!",
-      "channel": "BWF TV",
-      "description": "All-out attack! \n\n#HSBCbadminton #BWFWorldTour #SyedModi2026\n\nSubscribe: http://smarturl.it/BWFsubscribe  \n\nDownload the Badminton4U app: https://badminton4u.sport\n\nBWF TV is the official channel of the Badminton World Federation (BWF), where we bring to you live, catch-up and delayed streaming of t",
-      "tags": [
-        "#HSBCbadminton",
-        "#BWF",
-        "#badminton",
-        "#BWFWorldTour",
-        "2026",
-        "NA Sung Seung",
-        "WANG Chan",
-        "Raymond INDRA",
-        "Nikolaus JOAQUIN"
-      ],
-      "published": "2026-11-30",
-      "views": 8151,
-      "seconds": 58,
-      "vertical": false,
-      "url": "https://www.youtube.com/watch?v=e3gUSt3_ZsM",
-      "category": "Top play",
-      "blurb": "Na Sung Seung/Wang Chan vs Raymond Indra/Nikolaus Joaquin at the Syed Modi India International 2026.",
-      "throwback": false,
-      "link": "https://www.youtube.com/watch?v=e3gUSt3_ZsM",
-      "moment_at": null
-    }
+    "badminton": null
   }
 }
