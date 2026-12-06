@@ -1,6 +1,34 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "picks": {
-    "badminton": null
+    "badminton": {
+      "id": "H42s9gJ4V40",
+      "title": "HSBC Play of the Day | How did Lee Zii Jia get away with this while on his knees?",
+      "channel": "BWF TV",
+      "description": "HSBC Play of the Day | How did Lee Zii Jia get away with this while on his knees?\n\n#HSBCbadminton #BWFWorldTour #MalaysiaOpen2022\n\nSubscribe: http://smarturl.it/BWFsubscribe  \n\nDownload the Badminton4U app: https://badminton4u.sport\n\nBWF TV is the official channel of the Badminton World Federation (",
+      "tags": [
+        "#HSBCbadminton",
+        "#BWF",
+        "#badminton",
+        "#BWFWorldTour",
+        "2022",
+        "PETRONAS Malaysia Open 2022",
+        "wt_2022",
+        "HSBC BWF World Tour Super 750",
+        "Malaysia Open",
+        "Shesar Hiren RHUSTAVITO",
+        "LEE Zii Jia"
+      ],
+      "published": "2022-06-30",
+      "views": 91846,
+      "seconds": 47,
+      "vertical": false,
+      "url": "https://www.youtube.com/watch?v=H42s9gJ4V40",
+      "category": "Top play",
+      "blurb": "Throwback to Lee Zii Jia's incredible shot at the Hsbc Malaysia Open 2022!",
+      "throwback": true,
+      "link": "https://www.youtube.com/watch?v=H42s9gJ4V40",
+      "moment_at": null
+    }
   }
 }
