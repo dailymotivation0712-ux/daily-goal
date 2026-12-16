@@ -1,31 +1,33 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "picks": {
     "badminton": {
-      "id": "MOyM1Tf_GcY",
-      "title": "HSBC Play of the Day | A moment of magic!",
+      "id": "94mFro_OTR8",
+      "title": "HSBC Play of the Day | Outstanding from Loh Kean Yew!",
       "channel": "BWF TV",
-      "description": "A moment of magic!\n\n#HSBCbadminton #BWFWorldTourFinals #Hangzhou2026\n\nSubscribe: http://smarturl.it/BWFsubscribe  \n\nDownload the Badminton4U app: https://badminton4u.sport\n\nBWF TV is the official channel of the Badminton World Federation (BWF), where we bring to you live, catch-up and delayed stream",
+      "description": "Outstanding from Loh Kean Yew!\n\n#HSBCbadminton #BWFWorldTour #IndonesiaOpen2023\n\nSubscribe: http://smarturl.it/BWFsubscribe  \n\nDownload the Badminton4U app: https://badminton4u.sport\n\nBWF TV is the official channel of the Badminton World Federation (BWF), where we bring to you live, catch-up and del",
       "tags": [
         "#HSBCbadminton",
         "#BWF",
         "#badminton",
         "#BWFWorldTour",
-        "2026",
-        "FENG Yan Zhe",
-        "HUANG Dong Ping",
-        "Thom GICQUEL",
-        "Delphine DELRUE"
+        "2023",
+        "Kapal Api Group Indonesia Open 2023",
+        "wt_2023",
+        "HSBC BWF World Tour Super 1000",
+        "Indonesia Open",
+        "Chico Aura DWI WARDOYO",
+        "LOH Kean Yew"
       ],
-      "published": "2026-12-14",
-      "views": 12996,
-      "seconds": 28,
+      "published": "2023-06-14",
+      "views": 68847,
+      "seconds": 80,
       "vertical": false,
-      "url": "https://www.youtube.com/watch?v=MOyM1Tf_GcY",
+      "url": "https://www.youtube.com/watch?v=94mFro_OTR8",
       "category": "Top play",
-      "blurb": "Feng Yan Zhe/Huang Dong Ping vs Thom Gicquel/Delphine Delrue at the BWF World Tour Finals.",
-      "throwback": false,
-      "link": "https://www.youtube.com/watch?v=MOyM1Tf_GcY",
+      "blurb": "Throwback to Loh Kean Yew's outstanding performance at the 2023 Indonesia Open!",
+      "throwback": true,
+      "link": "https://www.youtube.com/watch?v=94mFro_OTR8",
       "moment_at": null
     }
   }
