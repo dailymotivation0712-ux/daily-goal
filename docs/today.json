@@ -1,6 +1,36 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "picks": {
-    "badminton": null
+    "badminton": {
+      "id": "qZXdaljW8Fw",
+      "title": "Play of the Day | An electric rally from Tan/Lai and Watanabe/Higashino",
+      "channel": "BWF TV",
+      "description": "Play of the Day | Quarterfinals | An electric rally from Tan/Lai and Watanabe/Higashino.\n\n#HSBCbadminton #BWFWorldTour #DenmarkOpen2021\n\nSubscribe: http://smarturl.it/BWFsubscribe  \n\nDownload the Badminton4U app: https://badminton4u.sport\n\nBWF TV is the official channel of the Badminton World Federa",
+      "tags": [
+        "#HSBCbadminton",
+        "#BWF",
+        "#badminton",
+        "#BWFWorldTour",
+        "2021",
+        "VICTOR Denmark Open 2021",
+        "wt_2021",
+        "HSBC BWF World Tour Super 1000",
+        "Denmark Open",
+        "Yuta WATANABE",
+        "Arisa HIGASHINO",
+        "TAN Kian Meng",
+        "LAI Pei Jing"
+      ],
+      "published": "2021-10-23",
+      "views": 73161,
+      "seconds": 47,
+      "vertical": false,
+      "url": "https://www.youtube.com/watch?v=qZXdaljW8Fw",
+      "category": "Top play",
+      "blurb": "A thrilling rally between Tan/Lai and Watanabe/Higashino at the Denmark Open 2021\u2014a moment to relive!",
+      "throwback": true,
+      "link": "https://www.youtube.com/watch?v=qZXdaljW8Fw",
+      "moment_at": null
+    }
   }
 }
