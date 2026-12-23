@@ -1,6 +1,34 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "picks": {
-    "badminton": null
+    "badminton": {
+      "id": "DZxQ67_IsYo",
+      "title": "HSBC Play of the Day | Captivating badminton from Viktor Axelsen and Lee Zii Jia!",
+      "channel": "BWF TV",
+      "description": "HSBC Play of the Day | Captivating badminton from Viktor Axelsen and Lee Zii Jia! \n\n#HSBCbadminton #BWFWorldTour #IndonesiaOpen2022\n\nSubscribe: http://smarturl.it/BWFsubscribe  \n\nDownload the Badminton4U app: https://badminton4u.sport\n\nBWF TV is the official channel of the Badminton World Federation",
+      "tags": [
+        "#HSBCbadminton",
+        "#BWF",
+        "#badminton",
+        "#BWFWorldTour",
+        "2022",
+        "EAST VENTURES Indonesia Open 2022",
+        "wt_2022",
+        "HSBC BWF World Tour Super 1000",
+        "Indonesia Open",
+        "Viktor AXELSEN",
+        "LEE Zii Jia"
+      ],
+      "published": "2022-06-19",
+      "views": 76388,
+      "seconds": 61,
+      "vertical": false,
+      "url": "https://www.youtube.com/watch?v=DZxQ67_IsYo",
+      "category": "Top play",
+      "blurb": "Relive the thrilling encounter between Viktor Axelsen and Lee Zii Jia at the 2022 Indonesia Open!",
+      "throwback": true,
+      "link": "https://www.youtube.com/watch?v=DZxQ67_IsYo",
+      "moment_at": null
+    }
   }
 }
